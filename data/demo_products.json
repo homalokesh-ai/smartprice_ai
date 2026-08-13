@@ -1,0 +1,320 @@
+[
+  {
+    "id": "iphone-15-128gb",
+    "keywords": ["iphone", "iphone 15", "apple iphone 15", "128gb", "blue", "B0CHX1W1XY", "apple-iphone-15"],
+    "canonical": {
+      "name": "Apple iPhone 15 (128 GB) - Blue",
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "variant": "128GB",
+      "color": "Blue",
+      "category": "Smartphones",
+      "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80",
+      "base_url": "https://www.amazon.in/dp/B0CHX1W1XY"
+    },
+    "listings": [
+      {
+        "platform": "Flipkart",
+        "name": "Apple iPhone 15 (Blue, 128 GB)",
+        "price": 62999,
+        "original_price": 69900,
+        "discount": 10,
+        "rating": 4.6,
+        "reviews": 18450,
+        "availability": "In Stock",
+        "delivery": "Free Delivery by Tomorrow",
+        "url": "https://www.flipkart.com/apple-iphone-15-blue-128-gb/p/itmbf14ef54f645d",
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Croma",
+        "name": "Apple iPhone 15 128GB Storage Blue",
+        "price": 63990,
+        "original_price": 69900,
+        "discount": 8,
+        "rating": 4.5,
+        "reviews": 3200,
+        "availability": "In Stock",
+        "delivery": "Express 3-Hour Delivery",
+        "url": "https://www.croma.com/apple-iphone-15-128gb-blue/p/300652",
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Amazon",
+        "name": "Apple iPhone 15 (128 GB) - Blue",
+        "price": 64999,
+        "original_price": 69900,
+        "discount": 7,
+        "rating": 4.5,
+        "reviews": 12450,
+        "availability": "In Stock",
+        "delivery": "Free Prime Delivery",
+        "url": "https://www.amazon.in/dp/B0CHX1W1XY",
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Reliance Digital",
+        "name": "Apple iPhone 15 128 GB, Blue",
+        "price": 64500,
+        "original_price": 69900,
+        "discount": 8,
+        "rating": 4.4,
+        "reviews": 1890,
+        "availability": "In Stock",
+        "delivery": "Standard Delivery (2-3 days)",
+        "url": "https://www.reliancedigital.in/apple-iphone-15-128gb-blue/p/493838200",
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "price_history": [
+      { "date": "30 Days Ago", "price": 69900 },
+      { "date": "20 Days Ago", "price": 67999 },
+      { "date": "10 Days Ago", "price": 65999 },
+      { "date": "Current Best", "price": 62999 }
+    ]
+  },
+  {
+    "id": "sony-wh1000xm5",
+    "keywords": ["sony", "sony wh-1000xm5", "xm5", "headphones", "B09XS7JWHH"],
+    "canonical": {
+      "name": "Sony WH-1000XM5 Wireless Noise Canceling Headphones - Black",
+      "brand": "Sony",
+      "model": "WH-1000XM5",
+      "variant": "Over-Ear Wireless",
+      "color": "Black",
+      "category": "Audio & Headphones",
+      "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=80",
+      "base_url": "https://www.amazon.in/dp/B09XS7JWHH"
+    },
+    "listings": [
+      {
+        "platform": "Amazon",
+        "name": "Sony WH-1000XM5 Wireless Industry Leading ANC Headphones - Black",
+        "price": 26990,
+        "original_price": 34990,
+        "discount": 23,
+        "rating": 4.6,
+        "reviews": 8920,
+        "availability": "In Stock",
+        "delivery": "Free Same-Day Delivery",
+        "url": "https://www.amazon.in/dp/B09XS7JWHH",
+        "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Flipkart",
+        "name": "Sony WH-1000XM5 Bluetooth Headset (Black, Over the Ear)",
+        "price": 27490,
+        "original_price": 34990,
+        "discount": 21,
+        "rating": 4.5,
+        "reviews": 4310,
+        "availability": "In Stock",
+        "delivery": "Free Delivery in 2 Days",
+        "url": "https://www.flipkart.com/sony-wh-1000xm5-bluetooth-headset/p/itm5a76c8c45f4e1",
+        "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Tata CLiQ",
+        "name": "Sony WH-1000XM5 Over Ear Active Noise Cancelling Headphones Black",
+        "price": 25990,
+        "original_price": 34990,
+        "discount": 26,
+        "rating": 4.7,
+        "reviews": 1120,
+        "availability": "In Stock",
+        "delivery": "Standard Delivery (3 days)",
+        "url": "https://www.tatacliq.com/sony-wh-1000xm5-headphones-black/p-mp0000000182",
+        "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "price_history": [
+      { "date": "30 Days Ago", "price": 34990 },
+      { "date": "20 Days Ago", "price": 29990 },
+      { "date": "10 Days Ago", "price": 27990 },
+      { "date": "Current Best", "price": 25990 }
+    ]
+  },
+  {
+    "id": "macbook-air-m2",
+    "keywords": ["macbook", "macbook air", "m2", "apple macbook", "B0B3C2483X"],
+    "canonical": {
+      "name": "Apple MacBook Air Laptop M2 chip (8GB RAM, 256GB SSD, Midnight)",
+      "brand": "Apple",
+      "model": "MacBook Air M2",
+      "variant": "8GB RAM / 256GB SSD",
+      "color": "Midnight",
+      "category": "Laptops",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80",
+      "base_url": "https://www.amazon.in/dp/B0B3C2483X"
+    },
+    "listings": [
+      {
+        "platform": "Croma",
+        "name": "Apple MacBook Air 2022 (M2, 8GB RAM, 256GB SSD, Midnight)",
+        "price": 84900,
+        "original_price": 99900,
+        "discount": 15,
+        "rating": 4.8,
+        "reviews": 2150,
+        "availability": "In Stock",
+        "delivery": "Free Store Pickup / Delivery",
+        "url": "https://www.croma.com/apple-macbook-air-m2-8gb-256gb-midnight/p/256606",
+        "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Amazon",
+        "name": "Apple 2022 MacBook Air Laptop with M2 chip: 13.6-inch Liquid Retina Display",
+        "price": 86990,
+        "original_price": 99900,
+        "discount": 13,
+        "rating": 4.7,
+        "reviews": 6540,
+        "availability": "In Stock",
+        "delivery": "Free Prime Delivery",
+        "url": "https://www.amazon.in/dp/B0B3C2483X",
+        "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Flipkart",
+        "name": "Apple 2022 MacBook Air Apple M2 - (8 GB/256 GB SSD/Mac OS Monterey) Midnight",
+        "price": 85990,
+        "original_price": 99900,
+        "discount": 14,
+        "rating": 4.7,
+        "reviews": 8920,
+        "availability": "In Stock",
+        "delivery": "Free Delivery in 2 Days",
+        "url": "https://www.flipkart.com/apple-2022-macbook-air-m2-8-gb-256-gb-ssd-mac-os-monterey-mly33hn-a/p/itm123456789",
+        "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "price_history": [
+      { "date": "30 Days Ago", "price": 94900 },
+      { "date": "20 Days Ago", "price": 89900 },
+      { "date": "10 Days Ago", "price": 86990 },
+      { "date": "Current Best", "price": 84900 }
+    ]
+  },
+  {
+    "id": "galaxy-watch-6",
+    "keywords": ["galaxy watch", "watch 6", "samsung watch", "B0CCMFLJ1C"],
+    "canonical": {
+      "name": "Samsung Galaxy Watch6 Bluetooth (44mm, Graphite)",
+      "brand": "Samsung",
+      "model": "Galaxy Watch 6",
+      "variant": "44mm BT",
+      "color": "Graphite",
+      "category": "Smartwatches",
+      "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=600&q=80",
+      "base_url": "https://www.amazon.in/dp/B0CCMFLJ1C"
+    },
+    "listings": [
+      {
+        "platform": "Flipkart",
+        "name": "SAMSUNG Galaxy Watch6 44mm Bluetooth Smartwatch (Graphite Strap, Medium)",
+        "price": 18999,
+        "original_price": 33999,
+        "discount": 44,
+        "rating": 4.4,
+        "reviews": 3120,
+        "availability": "In Stock",
+        "delivery": "Free Express Delivery",
+        "url": "https://www.flipkart.com/samsung-galaxy-watch6-44mm-bluetooth/p/itm5a91b2c3d4e5f",
+        "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Amazon",
+        "name": "Samsung Galaxy Watch6 Bluetooth (44mm, Graphite) with Fitness Tracker",
+        "price": 19499,
+        "original_price": 33999,
+        "discount": 42,
+        "rating": 4.3,
+        "reviews": 4890,
+        "availability": "In Stock",
+        "delivery": "Free Prime Delivery",
+        "url": "https://www.amazon.in/dp/B0CCMFLJ1C",
+        "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Reliance Digital",
+        "name": "Samsung Galaxy Watch 6 44mm Bluetooth, Graphite",
+        "price": 19990,
+        "original_price": 33999,
+        "discount": 41,
+        "rating": 4.3,
+        "reviews": 850,
+        "availability": "In Stock",
+        "delivery": "Standard Delivery",
+        "url": "https://www.reliancedigital.in/samsung-galaxy-watch-6-44mm-graphite/p/493839110",
+        "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "price_history": [
+      { "date": "30 Days Ago", "price": 24999 },
+      { "date": "20 Days Ago", "price": 21999 },
+      { "date": "10 Days Ago", "price": 19999 },
+      { "date": "Current Best", "price": 18999 }
+    ]
+  },
+  {
+    "id": "nike-air-max-270",
+    "keywords": ["nike", "air max", "air max 270", "shoes", "sneakers"],
+    "canonical": {
+      "name": "Nike Men Air Max 270 Running Shoes - Black/White",
+      "brand": "Nike",
+      "model": "Air Max 270",
+      "variant": "UK 9",
+      "color": "Black / White",
+      "category": "Footwear",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
+      "base_url": "https://www.flipkart.com/nike-air-max-270-running-shoes/p/itm123nike270"
+    },
+    "listings": [
+      {
+        "platform": "Flipkart",
+        "name": "NIKE Air Max 270 Sneakers For Men (Black)",
+        "price": 11495,
+        "original_price": 13995,
+        "discount": 17,
+        "rating": 4.5,
+        "reviews": 1240,
+        "availability": "In Stock",
+        "delivery": "Free Delivery",
+        "url": "https://www.flipkart.com/nike-air-max-270-running-shoes/p/itm123nike270",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Myntra",
+        "name": "Nike Men Black AIR MAX 270 Sneakers",
+        "price": 10995,
+        "original_price": 13995,
+        "discount": 21,
+        "rating": 4.6,
+        "reviews": 2890,
+        "availability": "In Stock",
+        "delivery": "Express Delivery in 24 Hours",
+        "url": "https://www.myntra.com/shoes/nike/nike-men-black-air-max-270-sneakers/1234567/buy",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "platform": "Amazon",
+        "name": "Nike Mens Air Max 270 Shoes Black/White",
+        "price": 12290,
+        "original_price": 13995,
+        "discount": 12,
+        "rating": 4.4,
+        "reviews": 980,
+        "availability": "In Stock",
+        "delivery": "Free Prime Delivery",
+        "url": "https://www.amazon.in/dp/B078XX2701",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "price_history": [
+      { "date": "30 Days Ago", "price": 13995 },
+      { "date": "20 Days Ago", "price": 12995 },
+      { "date": "10 Days Ago", "price": 11995 },
+      { "date": "Current Best", "price": 10995 }
+    ]
+  }
+]
